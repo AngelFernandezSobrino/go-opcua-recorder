@@ -1,0 +1,3 @@
+node_id,measurement,field,site,line
+ns=2;s=Machine1.Temperature,machine_metrics,temperature,plant-a,line-1
+ns=2;s=Machine1.Pressure,machine_metrics,pressure,plant-a,line-1

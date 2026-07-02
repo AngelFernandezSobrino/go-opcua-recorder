@@ -1,0 +1,26 @@
+# Binaries
+bin/
+*.exe
+*.test
+
+# Build and coverage output
+*.out
+coverage.out
+coverage-*.out
+
+# Go workspace artifacts
+go.work
+go.work.sum
+
+# Environment files
+.env
+.env.*
+
+# Editor and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
